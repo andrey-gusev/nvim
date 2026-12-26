@@ -1,0 +1,9 @@
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+shada/
+session/
+undo/
+.DS_Store
