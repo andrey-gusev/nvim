@@ -8,6 +8,10 @@ opt.cursorline = true
 opt.termguicolors = true
 opt.showmode = false
 opt.termguicolors = false
+opt.wrap = true
+opt.linebreak = true
+opt.breakindent = true
+opt.breakindentopt = "shift:2"
 
 -- Indentation
 opt.expandtab = true
@@ -27,7 +31,6 @@ opt.splitbelow = true
 
 -- Editing
 opt.undofile = true
-opt.wrap = false
 opt.scrolloff = 5
 opt.sidescrolloff = 5
 opt.clipboard = "unnamedplus"
